@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "ooobs-crm-erp-ialexrd",
+    "public": "public",
+    "ignore": ["*.tmp"],
+    "rewrites": [{ "source": "/result", "destination": "/result.json" }]
+  }
+}
