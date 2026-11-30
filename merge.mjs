@@ -126,7 +126,7 @@ export function mergeClients(crm, erp) {
       amount: rows.reduce((sum, row) => sum + Number(row.amount), 0),
       sources: [...new Set(rows.map(row => row.source))].sort(),
     };
-  });
+  }).filter(client => client.amount >= 200);
 
   return {
     clients,
